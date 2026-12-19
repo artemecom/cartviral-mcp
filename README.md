@@ -1,5 +1,7 @@
 # CartViral MCP Server
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-artemecom-cartviral-mcp-46ac2bfe/badge.svg)](https://www.tensorblock.co/mcp/servers/github-artemecom-cartviral-mcp-46ac2bfe)
+
 AI product videos, photos and ads for e-commerce, from any AI agent. [CartViral](https://cartviral.com) turns a product page or product photos into ready-to-post TikTok, Reels and Shorts clips, product photos, carousels, static ads and listing copy. This hosted MCP server (33 tools) lets Claude, ChatGPT, Codex, Cursor and other agents import products, generate clips and images, fetch download links, browse brand affiliate offers and pitch brands.
 
 - **Endpoint:** `https://app.cartviral.com/mcp` (Streamable HTTP, hosted, nothing to install)
